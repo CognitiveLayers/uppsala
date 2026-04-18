@@ -1,5 +1,11 @@
 # Uppsala
 
+> **Note**: `clayers-xml-uppsala` is a Clayers-specific fork of
+> [`uppsala`](https://github.com/kushaldas/uppsala), republished on
+> crates.io so the clayers project can pin a crates.io release.
+> Prefer the upstream `uppsala` crate when you can. Source for this
+> fork: <https://github.com/CognitiveLayers/uppsala>.
+
 A **zero-dependency** pure Rust XML library.
 
 Uppsala implements the core XML stack from parsing through schema validation,

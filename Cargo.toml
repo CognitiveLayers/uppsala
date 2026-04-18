@@ -1,11 +1,12 @@
 [package]
-name = "uppsala"
+name = "clayers-xml-uppsala"
 version = "0.3.0"
 edition = "2021"
-description = "A pure Rust XML parser, DOM, namespace, XPath, and XSD validation library"
+authors = ["Kushal Das"]
+description = "Clayers-specific fork of `uppsala`: a pure Rust XML parser, DOM, namespace, XPath, and XSD 1.1 validation library."
 license = "BSD-2-Clause"
 keywords = ["xml", "dom", "xpath", "xsd", "parser"]
-repository = "https://github.com/kushaldas/uppsala"
+repository = "https://github.com/CognitiveLayers/uppsala"
 readme = "README.md"
 categories = ["parser-implementations", "encoding", "web-programming"]
 exclude = ["test-data/", "perf.data"]
